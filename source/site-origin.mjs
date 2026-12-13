@@ -1,4 +1,4 @@
-const defaultOrigin = 'https://apkina-creator-gear.rabiajamal760.chatgpt.site';
+const defaultOrigin = 'https://apkina-new.vercel.app';
 const configuredOrigin = [
   process.env.PUBLIC_SITE_URL,
   process.env.SITE_URL,
